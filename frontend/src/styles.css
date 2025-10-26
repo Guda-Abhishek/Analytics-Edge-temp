@@ -1,0 +1,24 @@
+:root{--bg:#1f1f1f;--panel:#2a2a2a;--accent:#f2c811;--text:#f3f3f3}
+body{margin:0;background:var(--bg);color:var(--text);font-family:Arial,sans-serif}
+.app{display:flex;height:100vh}
+.left{width:72px;background:var(--panel);display:flex;flex-direction:column;align-items:center;padding:12px;gap:18px}
+.left .icon{width:40px;height:40px;background:#0002;border-radius:8px;display:flex;align-items:center;justify-content:center}
+.main{flex:1;display:flex;flex-direction:column}
+.top{height:64px;background:linear-gradient(90deg,#252525,#2a2a2a);display:flex;align-items:center;justify-content:space-between;padding:0 16px;border-bottom:1px solid #0008}
+.menu{height:44px;background:var(--panel);display:flex;align-items:center;padding:8px 12px;gap:8px;border-bottom:1px solid #0008}
+.ribbon{height:64px;background:#232323;display:flex;align-items:center;padding:8px 12px;gap:8px;border-bottom:1px solid #0008}
+.canvas{flex:1;display:flex;gap:12px;padding:12px}
+.workspace{flex:1;background:var(--panel);border-radius:6px;padding:12px;overflow:auto}
+.right{width:320px;display:flex;flex-direction:column;gap:12px}
+.panel{background:#222;border-radius:6px;padding:12px}
+button{background:var(--accent);border:none;padding:8px 12px;border-radius:6px;color:#000;font-weight:600;cursor:pointer}
+select,input{padding:6px;border-radius:6px;border:1px solid #333;background:#111;color:var(--text)}
+.toolbar-group{display:flex;gap:8px;align-items:center}
+
+
+/* Auth styles */
+.auth-card { max-width:360px; margin:60px auto; padding:20px; border-radius:8px; box-shadow:0 4px 12px rgba(0,0,0,0.08); text-align:center; }
+.auth-card form { display:flex; flex-direction:column; gap:8px; }
+.auth-card input { padding:10px; border-radius:6px; border:1px solid #ddd; }
+.auth-card button { padding:10px; border-radius:6px; border:none; cursor:pointer; }
+.error { color: #b00020; margin-top:8px; }

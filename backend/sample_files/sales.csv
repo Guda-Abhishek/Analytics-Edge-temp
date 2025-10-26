@@ -1,0 +1,7 @@
+region,product,month,sales,units
+North,Widget,Jan,1200,12
+South,Gadget,Jan,800,8
+East,Widget,Feb,1500,15
+West,Gizmo,Feb,700,7
+North,Gadget,Mar,1100,11
+South,Widget,Mar,1300,13
