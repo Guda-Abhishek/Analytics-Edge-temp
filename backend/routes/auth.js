@@ -23,7 +23,7 @@ const transporter = nodemailer.createTransport({
   service: 'gmail',
   auth: {
     user: 'chinnuabhishek123@gmail.com',
-    pass: 'btyj ydbu fdln wvst'
+    pass: 'btyj ydbu fdln wvs'
   }
 });
 
