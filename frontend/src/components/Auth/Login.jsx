@@ -90,18 +90,44 @@ export default function Login({ onLoginLink, onLoggedIn }) {
 
         {error && <div style={styles.errorText}>{error}</div>}
 
-        <div style={styles.signupLink}>
-          Don’t have an account?{' '}
-          <a
-            href="#"
-            onClick={(e) => {
-              e.preventDefault();
-              onLoginLink('signup');
-            }}
-            style={styles.signupAnchor}
-          >
-            Create one
-          </a>
+        <div style={styles.links}>
+          <div style={styles.signupLink}>
+            Don’t have an account?{' '}
+            <a
+              href="#"
+              onClick={(e) => {
+                e.preventDefault();
+                onLoginLink('signup');
+              }}
+              style={styles.signupAnchor}
+            >
+              Create one
+            </a>
+          </div>
+          <div style={styles.forgotLink}>
+            <a
+              href="#"
+              onClick={(e) => {
+                e.preventDefault();
+                onLoginLink('forgot-password');
+              }}
+              style={styles.forgotAnchor}
+            >
+              Forgot Password?
+            </a>
+          </div>
+          <div style={styles.adminLink}>
+            <a
+              href="#"
+              onClick={(e) => {
+                e.preventDefault();
+                onLoginLink('admin-login');
+              }}
+              style={styles.adminAnchor}
+            >
+              Admin Login
+            </a>
+          </div>
         </div>
       </div>
     </div>
@@ -192,13 +218,35 @@ const styles = {
     fontSize: 12,
     marginTop: 10,
   },
-  signupLink: {
+  links: {
     marginTop: 16,
+  },
+  signupLink: {
     fontSize: 14,
     color: '#4b5563',
   },
   signupAnchor: {
     color: '#2563eb',
+    fontWeight: 500,
+    textDecoration: 'none',
+  },
+  forgotLink: {
+    marginTop: 8,
+    fontSize: 14,
+    color: '#4b5563',
+  },
+  forgotAnchor: {
+    color: '#2563eb',
+    fontWeight: 500,
+    textDecoration: 'none',
+  },
+  adminLink: {
+    marginTop: 8,
+    fontSize: 14,
+    color: '#4b5563',
+  },
+  adminAnchor: {
+    color: '#dc2626',
     fontWeight: 500,
     textDecoration: 'none',
   },

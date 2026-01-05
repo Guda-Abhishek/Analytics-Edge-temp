@@ -7,6 +7,10 @@ import MainCanvas from './components/MainCanvas';
 import RightPanels from './components/RightPanels';
 import Login from './components/Auth/Login';
 import Register from './components/Auth/Register';
+import ForgotPassword from './components/Auth/ForgotPassword';
+import VerifyOTP from './components/Auth/VerifyOTP';
+import ResetPassword from './components/Auth/ResetPassword';
+import AdminLogin from './components/Auth/AdminLogin';
 
 export default function App(){
   const [currentFile, setCurrentFile] = useState(null);
@@ -26,7 +30,22 @@ export default function App(){
   const onLoggedIn = (u) => { setUser(u); setView('app'); };
 
   if (view !== 'app' && !user) {
-    return view === 'signin' ? <Login onLoginLink={setView} onLoggedIn={onLoggedIn} /> : <Register onLoginLink={setView} onLoggedIn={onLoggedIn} />;
+    switch (view) {
+      case 'signin':
+        return <Login onLoginLink={setView} onLoggedIn={onLoggedIn} />;
+      case 'signup':
+        return <Register onLoginLink={setView} onLoggedIn={onLoggedIn} />;
+      case 'forgot-password':
+        return <ForgotPassword onBack={setView} />;
+      case 'verify-otp':
+        return <VerifyOTP onBack={setView} />;
+      case 'reset-password':
+        return <ResetPassword onBack={setView} />;
+      case 'admin-login':
+        return <AdminLogin onLoginLink={setView} onLoggedIn={onLoggedIn} />;
+      default:
+        return <Login onLoginLink={setView} onLoggedIn={onLoggedIn} />;
+    }
   }
 
   return (
